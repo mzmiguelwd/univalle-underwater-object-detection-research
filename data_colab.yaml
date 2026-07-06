@@ -1,5 +1,5 @@
 # Paths
-path: /content/RUOD_YOLO_v3
+path: /content/RUOD_YOLO
 train: images/train
 val: images/valid
 test: images/test

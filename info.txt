@@ -3,14 +3,12 @@ Train: 70% --> 9800
 Valid: 10% --> 1400
 Test: 20% --> 2800
 
-Datasets/RUOD_YOLO_v3/images
-Datasets/RUOD_YOLO_v3/images/test
-Datasets/RUOD_YOLO_v3/images/train
-Datasets/RUOD_YOLO_v3/images/valid
-Datasets/RUOD_YOLO_v3/labels
-Datasets/RUOD_YOLO_v3/labels/test
-Datasets/RUOD_YOLO_v3/labels/train
-Datasets/RUOD_YOLO_v3/labels/valid
-Datasets/RUOD_YOLO_v3/data_colab.yaml
-Datasets/RUOD_YOLO_v3/data_local.yaml
-Datasets/RUOD_YOLO_v3/info.txt
+Datasets/RUOD_YOLO/images/test
+Datasets/RUOD_YOLO/images/train
+Datasets/RUOD_YOLO/images/valid
+Datasets/RUOD_YOLO/labels/test
+Datasets/RUOD_YOLO/labels/train
+Datasets/RUOD_YOLO/labels/valid
+Datasets/RUOD_YOLO/data_colab.yaml
+Datasets/RUOD_YOLO/data_local.yaml
+Datasets/RUOD_YOLO/info.txt

@@ -1,5 +1,5 @@
 # Paths
-path: C:\Users\mzmig\Desktop\Software Engineering\univalle-5to\univalle-underwater-object-detection-research\Datasets\RUOD_YOLO_v3
+path: C:\Users\mzmig\Desktop\Software Engineering\univalle-5to\univalle-underwater-object-detection-research\Datasets\RUOD_YOLO
 train: images/train
 val: images/valid
 test: images/test
