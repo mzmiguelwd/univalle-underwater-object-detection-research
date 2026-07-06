@@ -40,6 +40,10 @@ The `Models/` folder stores training outputs and weights. The main runs included
 
 Each model folder typically contains the final training weights under `weights/best.pt` and `weights/last.pt`.
 
+The Models weights have been compressed into a separate folder called `Models-Weights` and uploaded to Google Drive. You can download them from here:
+
+- [Models-Weights folder](https://drive.google.com/file/d/10nYcrLjzrXSgkffPw9Lij-g5BKYd8cWj/view?usp=sharing)
+
 ## Scripts and Notebooks
 
 The `Scripts/` folder contains the notebooks used throughout the research workflow:
